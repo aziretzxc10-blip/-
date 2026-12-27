@@ -1,0 +1,17 @@
+body{
+    background:  rgb(146, 136, 136);
+    color: white;
+    font-family: Arial;
+}
+
+.card{
+display: inline-block;
+background-color: rgb(91, 91, 195);
+padding: 15px;
+margin: 10px;
+border-radius: 12px;
+}
+.card img{
+    width: 129px;
+    object-fit: cover;
+}
